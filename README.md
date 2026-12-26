@@ -20,7 +20,7 @@
 
 <h3>
   <a href="https://github.com/pow4you/git-manager">
-    <picture>
+    <picture height="265">
       <source media="(prefers-color-scheme: dark)" srcset="https://github.com/pow4you/git-manager/blob/main/docs/images/banner-dark.svg" />
       <img src="https://github.com/pow4you/git-manager/blob/main/docs/images/banner-light.svg" alt="Git Manager: branch and history work, without memorising rebase" width="100%" />
     </picture>
