@@ -19,10 +19,12 @@
 <h2 align="center">Featured</h2>
 
 <h3>
+  <a href="https://github.com/pow4you/git-manager">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg" />
-      <img src="docs/images/banner-light.svg" alt="Git Manager: branch and history work, without memorising rebase" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/pow4you/git-manager/docs/images/banner-dark.svg" />
+      <img src="https://github.com/pow4you/git-manager/docs/images/banner-light.svg" alt="Git Manager: branch and history work, without memorising rebase" width="100%" />
     </picture>
+  </a>
 </h3>
 
 <p align="center">
