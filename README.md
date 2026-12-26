@@ -18,7 +18,14 @@
 
 <h2 align="center">Featured</h2>
 
-<h3 align="center"><a href="https://github.com/pow4you/git-manager">git-manager</a></h3>
+<h3>
+  <a href="https://github.com/pow4you/git-manager">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg" />
+      <img src="docs/images/banner-light.svg" alt="Git Manager: branch and history work, without memorising rebase" width="100%" />
+    </picture>
+  </a>
+</h3>
 
 <p align="center">
   A desktop Git client for branch and history work, built with Tauri, Rust and Vue.<br/>
@@ -32,6 +39,8 @@
   <li><strong>Undo/redo that cannot lose your work</strong></li>
   <li><strong>GitHub and GitLab</strong> included</li>
 </ul>
+
+Check it out: <a href="https://github.com/pow4you/git-manager">Get Git-Manager!</a> 
 
 <h2 align="center">Stats</h2>
 
